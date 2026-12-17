@@ -62,5 +62,3 @@ java -cp src fitness
 ## Author
 
 Developed as a Java programming project to practice Object-Oriented Programming concepts and fitness-related calculations.
-
-(ss1).(C:\Users\TUF_GAMING\OneDrive\Desktop\portfolio\Image\fit1.png)
